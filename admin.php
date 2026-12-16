@@ -620,8 +620,7 @@ $export_types = array(
     'icon' => 'icon-download',
     'color' => 'icon-red',
     'description' => l10n('Downloads of original files: date, user, IP address, photo and album'),
-    // the history table can be huge, counting its lines would slow down the page
-    'count' => null,
+    'count' => export_data_count(HISTORY_TABLE, 'image_type = \'high\''),
   ),
   'users' => array(
     'label' => l10n('Users'),
