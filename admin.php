@@ -577,7 +577,7 @@ SELECT
 
   if ('json' == $_GET['format'])
   {
-    echo json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE);
+    echo json_encode($data, JSON_PRETTY_PRINT | JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
   }
   exit();
 }
