@@ -16,19 +16,20 @@ check_status(ACCESS_ADMINISTRATOR);
 load_language('plugin.lang', EXPORT_DATA_PATH);
 
 // +-----------------------------------------------------------------------+
-// | Tabs                                                                  |
+// | Functions                                                             |
 // +-----------------------------------------------------------------------+
 
-$page['tab'] = 'home';
-
-// tabsheet
-include_once(PHPWG_ROOT_PATH.'admin/include/tabsheet.class.php');
-$tabsheet = new tabsheet();
-$tabsheet->set_id('export_data');
-
-$tabsheet->add('home', l10n('Export Data'), EXPORT_DATA_ADMIN);
-$tabsheet->select($page['tab']);
-$tabsheet->assign();
+/**
+ * Writes one CSV line with explicit parameters.
+ *
+ * Since PHP 8.4, relying on the default value of $escape is deprecated. An
+ * empty $escape disables PHP's proprietary escape mechanism: double quotes
+ * are doubled, as RFC 4180 (and spreadsheet software) expects.
+ */
+function export_data_fputcsv($handle, $fields)
+{
+  return fputcsv($handle, $fields, ',', '"', '');
+}
 
 // +-----------------------------------------------------------------------+
 // | Actions                                                               |
@@ -36,6 +37,11 @@ $tabsheet->assign();
 
 if (isset($_GET['type']))
 {
+  if (!isset($_GET['format']))
+  {
+    $_GET['format'] = 'csv';
+  }
+
   if ('json' == $_GET['format'])
   {
     header('Content-Type: application/json; charset=utf-8');
@@ -108,11 +114,11 @@ SELECT
       {
         if ($is_first)
         {
-          fputcsv($output, array_keys($cat));
+          export_data_fputcsv($output, array_keys($cat));
           $is_first = false;
         }
 
-        fputcsv($output, $cat);
+        export_data_fputcsv($output, $cat);
       }
     }
   }
@@ -173,13 +179,13 @@ SELECT
       {
         if ($is_first)
         {
-          fputcsv($output, array_keys($row));
+          export_data_fputcsv($output, array_keys($row));
           $is_first = false;
         }
 
         $row['groups'] = implode(' + ', $row['groups']);
 
-        fputcsv($output, $row);
+        export_data_fputcsv($output, $row);
       }
     }
   }
@@ -254,14 +260,14 @@ SELECT
       {
         if ($is_first)
         {
-          fputcsv($output, array_keys($row));
+          export_data_fputcsv($output, array_keys($row));
           $is_first = false;
         }
 
         $row['tags'] = implode(', ', $row['tags']);
         $row['album_ids'] = implode(',', $row['album_ids']);
 
-        fputcsv($output, $row);
+        export_data_fputcsv($output, $row);
       }
     }
   }
@@ -297,11 +303,11 @@ SELECT
       {
         if ($is_first)
         {
-          fputcsv($output, array_keys($row));
+          export_data_fputcsv($output, array_keys($row));
           $is_first = false;
         }
 
-        fputcsv($output, $row);
+        export_data_fputcsv($output, $row);
       }
     }
   }
@@ -449,7 +455,7 @@ SELECT
     {
       if ('csv' == $_GET['format'] and $is_first)
       {
-        fputcsv($output, $column_titles);
+        export_data_fputcsv($output, $column_titles);
         $is_first = false;
       }
       
@@ -486,7 +492,7 @@ SELECT
       }
       else
       {
-        fputcsv($output, $row);
+        export_data_fputcsv($output, $row);
       }
     }
   }
