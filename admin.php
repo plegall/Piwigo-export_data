@@ -4,7 +4,7 @@ if (!defined("PHPWG_ROOT_PATH"))
   die ("Hacking attempt!");
 }
 
-check_input_parameter('type', $_GET, false, '/^(albums|comments|downloads|photos|users)$/');
+check_input_parameter('type', $_GET, false, '/^(albums|comments|downloads|photos|tags|users)$/');
 check_input_parameter('format', $_GET, false, '/^(csv|json)$/');
 
 // +-----------------------------------------------------------------------+
@@ -266,6 +266,53 @@ SELECT
 
         $row['tags'] = implode(', ', $row['tags']);
         $row['album_ids'] = implode(',', $row['album_ids']);
+
+        export_data_fputcsv($output, $row);
+      }
+    }
+  }
+
+  if ('tags' == $_GET['type'])
+  {
+    $query = '
+SELECT
+    tag_id,
+    COUNT(*) AS counter
+  FROM '.IMAGE_TAG_TABLE.'
+  GROUP BY tag_id
+;';
+    $nb_photos_of_tag = query2array($query, 'tag_id', 'counter');
+
+    $query = '
+SELECT
+    id,
+    name,
+    url_name,
+    lastmodified
+  FROM '.TAGS_TABLE.'
+  ORDER BY id
+;';
+    $result = pwg_query($query);
+
+    set_make_full_url();
+    $is_first = true;
+
+    while ($row = pwg_db_fetch_assoc($result))
+    {
+      $row['nb_photos'] = (int)($nb_photos_of_tag[ $row['id'] ] ?? 0);
+      $row['url'] = make_index_url(array('tags' => array($row)));
+
+      if ('json' == $_GET['format'])
+      {
+        $data[] = $row;
+      }
+      else
+      {
+        if ($is_first)
+        {
+          export_data_fputcsv($output, array_keys($row));
+          $is_first = false;
+        }
 
         export_data_fputcsv($output, $row);
       }
