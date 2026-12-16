@@ -31,6 +31,37 @@ function export_data_fputcsv($handle, $fields)
   return fputcsv($handle, $fields, ',', '"', '');
 }
 
+/**
+ * Returns the number of rows of a table, with an optional WHERE clause.
+ */
+function export_data_count($table, $where = '1=1')
+{
+  $query = '
+SELECT
+    COUNT(*)
+  FROM '.$table.'
+  WHERE '.$where.'
+;';
+  list($counter) = pwg_db_fetch_row(pwg_query($query));
+
+  return (int)$counter;
+}
+
+// +-----------------------------------------------------------------------+
+// | Tabs                                                                  |
+// +-----------------------------------------------------------------------+
+
+$page['tab'] = 'home';
+
+// tabsheet
+include_once(PHPWG_ROOT_PATH.'admin/include/tabsheet.class.php');
+$tabsheet = new tabsheet();
+$tabsheet->set_id('export_data');
+
+$tabsheet->add('home', l10n('Export Data'), EXPORT_DATA_ADMIN);
+$tabsheet->select($page['tab']);
+$tabsheet->assign();
+
 // +-----------------------------------------------------------------------+
 // | Actions                                                               |
 // +-----------------------------------------------------------------------+
@@ -555,6 +586,58 @@ SELECT
 // | form                                                                  |
 // +-----------------------------------------------------------------------+
 
+$export_types = array(
+  'albums' => array(
+    'label' => l10n('Albums'),
+    'icon' => 'icon-folder-open',
+    'color' => 'icon-yellow',
+    'description' => l10n('Name, parent album, full path and URL of each album'),
+    'count' => export_data_count(CATEGORIES_TABLE),
+  ),
+  'photos' => array(
+    'label' => l10n('Photos'),
+    'icon' => 'icon-picture',
+    'color' => 'icon-blue',
+    'description' => l10n('File, dates, title, author, visits, size, GPS coordinates, description, tags and albums'),
+    'count' => export_data_count(IMAGES_TABLE),
+  ),
+  'tags' => array(
+    'label' => l10n('Tags'),
+    'icon' => 'icon-tags',
+    'color' => 'icon-purple',
+    'description' => l10n('Name, URL name, last modification date, number of photos and URL of each tag'),
+    'count' => export_data_count(TAGS_TABLE),
+  ),
+  'comments' => array(
+    'label' => l10n('Comments'),
+    'icon' => 'icon-chat',
+    'color' => 'icon-green',
+    'description' => l10n('Photo, date, author, email, website, validation status and content'),
+    'count' => export_data_count(COMMENTS_TABLE),
+  ),
+  'downloads' => array(
+    'label' => l10n('Downloads'),
+    'icon' => 'icon-download',
+    'color' => 'icon-red',
+    'description' => l10n('Downloads of original files: date, user, IP address, photo and album'),
+    // the history table can be huge, counting its lines would slow down the page
+    'count' => null,
+  ),
+  'users' => array(
+    'label' => l10n('Users'),
+    'icon' => 'icon-users',
+    'color' => 'icon-grey',
+    'description' => l10n('Username, email, status, language, registration date, privacy level, groups and last visit'),
+    'count' => export_data_count(USER_INFOS_TABLE, 'user_id != '.$conf['guest_id']),
+  ),
+);
+
+foreach ($export_types as $type => $export_type)
+{
+  $export_types[$type]['url_csv'] = EXPORT_DATA_ADMIN.'&amp;type='.$type.'&amp;format=csv';
+  $export_types[$type]['url_json'] = EXPORT_DATA_ADMIN.'&amp;type='.$type.'&amp;format=json';
+}
+
 // define template file
 $template->set_filename('export_data_content', realpath(EXPORT_DATA_PATH . 'admin.tpl'));
 
@@ -563,6 +646,7 @@ $template->assign(
   array(
     'EXPORT_DATA_ADMIN' => EXPORT_DATA_ADMIN,
     'ADMIN_PAGE_TITLE' => 'Export Data',
+    'export_types' => $export_types,
   )
 );
 
