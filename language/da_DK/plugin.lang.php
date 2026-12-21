@@ -20,9 +20,14 @@
 // | Foundation, Inc., 59 Temple Place - Suite 330, Boston, MA 02111-1307, |
 // | USA.                                                                  |
 // +-----------------------------------------------------------------------+
-$lang['Export albums'] = 'Eksporter albummer';
 $lang['Export Data'] = 'Export Data';
-$lang['Export photos'] = 'Eksporter fotografier';
-$lang['Export comments'] = 'Eksporter kommentarer';
-$lang['Export downloads'] = 'Eksportér downloads';
-$lang['Export users'] = 'Eksportér brugere';
+$lang['Data'] = 'Data';
+$lang['Downloads of original files: date, user, IP address, photo and album'] = 'Downloads af originale filer: data, bruger, IP-adresse, fotografi og album';
+$lang['Each export is downloaded as a UTF-8 file. CSV files use a comma as separator and open in any spreadsheet software, JSON files are meant for developers and data migrations.'] = 'Hver eksport downloades som en UTF-8-fil. CSV-filer anvender komma som separator og åbner i alle regnearksprogrammer. JSON-filer er beregnet til udviklere og datamigreringer.';
+$lang['Exported fields'] = 'Eksporterede felter';
+$lang['File, dates, title, author, visits, size, GPS coordinates, description, tags and albums'] = 'Fil, datoer, titel, forfatter, besøg, størrelse, GPS-koordinater, beskrivelse, tags og albummer';
+$lang['Items'] = 'Elementer';
+$lang['Name, URL name, last modification date, number of photos and URL of each tag'] = 'Navn, URL-navn, dato for seneste ændring, antal fotografier og hvert tags\' URL';
+$lang['Name, parent album, full path and URL of each album'] = 'Navn, forælderalbum, fuld sti og hvert albums URL';
+$lang['Photo, date, author, email, website, validation status and content'] = 'Foto, dato, forfatter, mailadresse, websted, valideringsstatus og indhold';
+$lang['Username, email, status, language, registration date, privacy level, groups and last visit'] = 'Brugernavn, mailadresse, status, sprog, registreringsdato, privatlivsniveau, grupper og seneste besøg';
