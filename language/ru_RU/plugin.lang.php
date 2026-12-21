@@ -21,8 +21,13 @@
 // | USA.                                                                  |
 // +-----------------------------------------------------------------------+
 $lang['Export Data'] = 'Экспорт данных';
-$lang['Export albums'] = 'Экспорт альбомов';
-$lang['Export photos'] = 'Экспорт изображений';
-$lang['Export comments'] = 'Экспорт комментариев';
-$lang['Export downloads'] = 'Экспорт загрузок';
-$lang['Export users'] = 'Экспорт пользователей';
+$lang['Items'] = 'Темы';
+$lang['Username, email, status, language, registration date, privacy level, groups and last visit'] = 'Имя пользователя, е-мейл, статус, язык, дата регистрации, уровень приватности, группы и последнее посещение';
+$lang['Photo, date, author, email, website, validation status and content'] = 'Фото, дата, автор, е-мейл, язык, веб-сайт, статус проверки и содержание';
+$lang['Name, parent album, full path and URL of each album'] = 'Имя, родительский альбом, полный путь и ссылка (URL) каждого альбома';
+$lang['Name, URL name, last modification date, number of photos and URL of each tag'] = 'Имя, ссылка (URL), дата последнего изменения, число фотографий и ссылка (URL) для каждого тэга';
+$lang['File, dates, title, author, visits, size, GPS coordinates, description, tags and albums'] = 'Файл, дата, заголовок, автор, число просмотров, размер, GPS-координаты, описание, тэги и альбомы';
+$lang['Exported fields'] = 'Каждый экспорт скачивается как файл в кодировке UTF-8. Файлы в формате CSV используют запятую как разделитель полей и могут быть открыты в любой программе электронных таблиц. Файлы JSON предназначены для разработчиков или переноса данных.';
+$lang['Downloads of original files: date, user, IP address, photo and album'] = 'Данные';
+$lang['Each export is downloaded as a UTF-8 file. CSV files use a comma as separator and open in any spreadsheet software, JSON files are meant for developers and data migrations.'] = 'Скачивание исходных файлов: дата, пользователь, IP-адрес, фото и альбом.';
+$lang['Data'] = 'Данные';
