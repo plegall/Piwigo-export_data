@@ -21,8 +21,13 @@
 // | USA.                                                                  |
 // +-----------------------------------------------------------------------+
 $lang['Export Data'] = 'Daten exportieren';
-$lang['Export albums'] = 'Alben exportieren';
-$lang['Export photos'] = 'Bilder exportieren';
-$lang['Export comments'] = 'Kommentare exportieren';
-$lang['Export downloads'] = 'Downloads exportieren';
-$lang['Export users'] = 'Benutzer exportieren';
+$lang['Name, URL name, last modification date, number of photos and URL of each tag'] = 'Name, URL-Name, Datum der letzten Änderung, Anzahl der Fotos und URL jedes Tags';
+$lang['Name, parent album, full path and URL of each album'] = 'Name, übergeordnetes Album, vollständiger Pfad und URL jedes Albums';
+$lang['Photo, date, author, email, website, validation status and content'] = 'Foto, Datum, Autor, E-Mail-Adresse, Website, Validierungsstatus und Inhalt';
+$lang['Username, email, status, language, registration date, privacy level, groups and last visit'] = 'Benutzername, E-Mail-Adresse, Status, Sprache, Registrierungsdatum, Datenschutzstufe, Gruppen und letzter Besuch';
+$lang['Exported fields'] = 'Exportierte Felder';
+$lang['File, dates, title, author, visits, size, GPS coordinates, description, tags and albums'] = 'Datei, Datum, Titel, Autor, Aufrufe, Größe, GPS-Koordinaten, Beschreibung, Tags und Alben';
+$lang['Items'] = 'Artikel';
+$lang['Data'] = 'Daten';
+$lang['Downloads of original files: date, user, IP address, photo and album'] = 'Downloads von Originaldateien: Datum, Benutzer, IP-Adresse, Foto und Album';
+$lang['Each export is downloaded as a UTF-8 file. CSV files use a comma as separator and open in any spreadsheet software, JSON files are meant for developers and data migrations.'] = 'Jeder Export wird als UTF-8-Datei heruntergeladen. CSV-Dateien verwenden ein Komma als Trennzeichen und lassen sich in jeder Tabellenkalkulationssoftware öffnen, JSON-Dateien sind für Entwickler und Datenmigrationen gedacht.';
