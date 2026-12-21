@@ -21,8 +21,13 @@
 // | USA.                                                                  |
 // +-----------------------------------------------------------------------+
 $lang['Export Data'] = '导出数据';
-$lang['Export albums'] = '导出相册';
-$lang['Export photos'] = '导出图片';
-$lang['Export comments'] = '导出评论';
-$lang['Export downloads'] = '导出下载';
-$lang['Export users'] = '导出用户';
+$lang['Data'] = '数据';
+$lang['Downloads of original files: date, user, IP address, photo and album'] = '原始文件下载记录：日期、用户、IP 地址、照片及相册';
+$lang['Each export is downloaded as a UTF-8 file. CSV files use a comma as separator and open in any spreadsheet software, JSON files are meant for developers and data migrations.'] = '每次导出均以 UTF‑8 编码文件下载。CSV 文件使用逗号作为分隔符，可在任意表格软件中打开；JSON 文件面向开发者，用于数据迁移。';
+$lang['Exported fields'] = '导出字段';
+$lang['File, dates, title, author, visits, size, GPS coordinates, description, tags and albums'] = '文件、日期、标题、作者、访问量、大小、GPS 坐标、描述、标签及相册';
+$lang['Items'] = '项目';
+$lang['Name, URL name, last modification date, number of photos and URL of each tag'] = '每个标签的名称、URL 别名、最后修改日期、照片数量及访问链接';
+$lang['Name, parent album, full path and URL of each album'] = '每个相册的名称、父级相册、完整路径及访问链接';
+$lang['Photo, date, author, email, website, validation status and content'] = '照片、日期、作者、邮箱、网站、审核状态及内容';
+$lang['Username, email, status, language, registration date, privacy level, groups and last visit'] = '用户名、邮箱、状态、语言、注册日期、隐私级别、用户组及最后访问时间';
