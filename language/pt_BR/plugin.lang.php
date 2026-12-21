@@ -21,8 +21,13 @@
 // | USA.                                                                  |
 // +-----------------------------------------------------------------------+
 $lang['Export Data'] = 'Exportar Dados';
-$lang['Export albums'] = 'Exportar Albuns';
-$lang['Export photos'] = 'Exportar fotos';
-$lang['Export comments'] = 'Exportar comentários';
-$lang['Export downloads'] = 'Exportar downloads';
-$lang['Export users'] = 'Exportar usuários';
+$lang['Data'] = 'Dados';
+$lang['Downloads of original files: date, user, IP address, photo and album'] = 'Downloads dos arquivos originais: data, usuário, endereço IP, foto e álbum.';
+$lang['Each export is downloaded as a UTF-8 file. CSV files use a comma as separator and open in any spreadsheet software, JSON files are meant for developers and data migrations.'] = 'Cada exportação é baixada como um arquivo UTF-8. Os arquivos CSV usam vírgula como separador e podem ser abertos em qualquer programa de planilha; os arquivos JSON são destinados a desenvolvedores e migrações de dados.';
+$lang['Exported fields'] = 'Campos exportados';
+$lang['File, dates, title, author, visits, size, GPS coordinates, description, tags and albums'] = 'Arquivo, datas, título, autor, visitas, tamanho, coordenadas GPS, descrição, etiquetas e álbuns';
+$lang['Items'] = 'Itens';
+$lang['Name, URL name, last modification date, number of photos and URL of each tag'] = 'Nome, nome da URL, data da última modificação, número de fotos e URL de cada tag.';
+$lang['Name, parent album, full path and URL of each album'] = 'Nome, álbum principal, caminho completo e URL de cada álbum';
+$lang['Photo, date, author, email, website, validation status and content'] = 'Foto, data, autor, e-mail, site, status de validação e conteúdo.';
+$lang['Username, email, status, language, registration date, privacy level, groups and last visit'] = 'Nome de usuário, e-mail, status, idioma, data de registro, nível de privacidade, grupos e última visita.';
