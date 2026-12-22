@@ -21,8 +21,13 @@
 // | USA.                                                                  |
 // +-----------------------------------------------------------------------+
 $lang['Export Data'] = 'Eksportuj dane';
-$lang['Export albums'] = 'Eksportuj albumy';
-$lang['Export photos'] = 'Eksportuj zdjęcia';
-$lang['Export comments'] = 'Eksportuj komentarze';
-$lang['Export downloads'] = 'Eksportuj pobrania';
-$lang['Export users'] = 'Eksportuj użytkowników';
+$lang['Name, parent album, full path and URL of each album'] = 'Nazwa, album nadrzędny, pełna ścieżka i adres URL każdego albumu';
+$lang['Photo, date, author, email, website, validation status and content'] = 'Zdjęcie, data, autor, e-mail, strona internetowa, status walidacji i zawartość';
+$lang['Username, email, status, language, registration date, privacy level, groups and last visit'] = 'Nazwa użytkownika, adres e-mail, status, język, data rejestracji, poziom prywatności, grupy i ostatnia wizyta';
+$lang['File, dates, title, author, visits, size, GPS coordinates, description, tags and albums'] = 'Plik, daty, tytuł, autor, wizyty, rozmiar, współrzędne GPS, opis, tagi i albumy';
+$lang['Items'] = 'Pozycje';
+$lang['Name, URL name, last modification date, number of photos and URL of each tag'] = 'Nazwa, adres URL, data ostatniej modyfikacji, liczba zdjęć i adres URL każdego tagu';
+$lang['Data'] = 'Dane';
+$lang['Downloads of original files: date, user, IP address, photo and album'] = 'Pobieranie oryginalnych plików: data, użytkownik, adres IP, zdjęcie i album';
+$lang['Each export is downloaded as a UTF-8 file. CSV files use a comma as separator and open in any spreadsheet software, JSON files are meant for developers and data migrations.'] = 'Każdy eksport jest pobierany jako plik UTF-8. Pliki CSV używają przecinka jako separatora i otwierają się w dowolnym oprogramowaniu do arkuszy kalkulacyjnych, pliki JSON są przeznaczone dla programistów i migracji danych.';
+$lang['Exported fields'] = 'Wyeksportowane pola';
