@@ -21,8 +21,13 @@
 // | USA.                                                                  |
 // +-----------------------------------------------------------------------+
 $lang['Export Data'] = 'Exportar datos';
-$lang['Export albums'] = 'Exportar álbums';
-$lang['Export photos'] = 'Exportación de fotografías';
-$lang['Export comments'] = 'Exportar comentarios';
-$lang['Export downloads'] = 'Exportar descargas';
-$lang['Export users'] = 'Exportar usuarios';
+$lang['Data'] = 'Datos';
+$lang['Downloads of original files: date, user, IP address, photo and album'] = 'Descarga de archivos originales: fecha, usuario, dirección IP, foto y álbum';
+$lang['Each export is downloaded as a UTF-8 file. CSV files use a comma as separator and open in any spreadsheet software, JSON files are meant for developers and data migrations.'] = 'Cada exportación se descarga como un archivo UTF-8. Los archivos CSV utilizan una coma como separador y se abren en cualquier software de hoja de cálculo. Los archivos JSON están pensados para desarrolladores y migraciones de datos.';
+$lang['Exported fields'] = 'Campos exportados';
+$lang['File, dates, title, author, visits, size, GPS coordinates, description, tags and albums'] = 'Archivo, fechas, título, autor, visitas, tamaño, coordenadas GPS, descripción, etiquetas y álbumes';
+$lang['Items'] = 'Elementos';
+$lang['Name, URL name, last modification date, number of photos and URL of each tag'] = 'Nombre, nombre de URL, fecha de última modificación, número de fotos y URL de cada etiqueta';
+$lang['Name, parent album, full path and URL of each album'] = 'Nombre, álbum padre, vía de acceso completa y URL de cada álbum';
+$lang['Photo, date, author, email, website, validation status and content'] = 'Foto, fecha, autor, correo electrónico, sitio web, estado de validación y contenido';
+$lang['Username, email, status, language, registration date, privacy level, groups and last visit'] = 'Nombre de usuario, correo electrónico, estado, idioma, fecha de registro, nivel de privacidad, grupos y última visita';
