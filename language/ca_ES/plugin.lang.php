@@ -21,8 +21,13 @@
 // | USA.                                                                  |
 // +-----------------------------------------------------------------------+
 $lang['Export Data'] = 'Exporta les dades';
-$lang['Export albums'] = 'Exporta els àlbums';
-$lang['Export photos'] = 'Exporta les fotos';
-$lang['Export comments'] = 'Exporta els comentaris';
-$lang['Export downloads'] = 'Exporta les descàrregues';
-$lang['Export users'] = 'Exporta usuaris';
+$lang['Data'] = 'Dades';
+$lang['Downloads of original files: date, user, IP address, photo and album'] = 'Descàrrega de fitxers originals: data, usuari, adreça IP, foto i àlbum';
+$lang['Each export is downloaded as a UTF-8 file. CSV files use a comma as separator and open in any spreadsheet software, JSON files are meant for developers and data migrations.'] = 'Cada exportació es descarrega com un fitxer UTF-8. Els fitxers CSV utilitzen una coma com a separador i es poden obrir en qualsevol programari de full de càlcul. Els fitxers JSON estan pensats per a desenvolupadors i migracions de dades.';
+$lang['Exported fields'] = 'Camps exportats';
+$lang['File, dates, title, author, visits, size, GPS coordinates, description, tags and albums'] = 'Fitxer, dates, títol, autor, visites, mida, coordinades GPS, descripció, etiquetes i àlbums';
+$lang['Items'] = 'Elements';
+$lang['Name, URL name, last modification date, number of photos and URL of each tag'] = 'Nom, nom de l\'URL, data de la darrera modificació, nombre de fotos i URL de cada etiqueta';
+$lang['Name, parent album, full path and URL of each album'] = 'Nom, àlbum pare, camí d\'accés sencer i URL de cada àlbum';
+$lang['Photo, date, author, email, website, validation status and content'] = 'Foto, data,autor, correu electrònic, lloc web, estat de validació i contingut';
+$lang['Username, email, status, language, registration date, privacy level, groups and last visit'] = 'Nom d\'usuari, correu electrònic, estat, idioma, data de registre, nivell de privadesa, grups i darrera visita';
