@@ -21,8 +21,13 @@
 // | USA.                                                                  |
 // +-----------------------------------------------------------------------+
 $lang['Export Data'] = 'Gegevens exporteren';
-$lang['Export albums'] = 'Albums exporteren';
-$lang['Export photos'] = 'Afbeeldingen exporteren';
-$lang['Export comments'] = 'Opmerkingen exporteren';
-$lang['Export downloads'] = 'Downloads exporteren';
-$lang['Export users'] = 'Gebruikers exporteren';
+$lang['Data'] = 'Data';
+$lang['Downloads of original files: date, user, IP address, photo and album'] = 'Download van originele bestanden, gebruikers, IP adres, foto en album';
+$lang['Each export is downloaded as a UTF-8 file. CSV files use a comma as separator and open in any spreadsheet software, JSON files are meant for developers and data migrations.'] = 'De export wordt gedownload als een UTF-8 bestand. CSV bestanden gebruiken een komma als scheidingsteken en kunnen worden geopend in spreadsheet software JSON-bestanden zijn bedoeld voor ontwikkelaars en gegevensmigratie.';
+$lang['Exported fields'] = 'Geëxporteerde velden ';
+$lang['File, dates, title, author, visits, size, GPS coordinates, description, tags and albums'] = 'Bestanden, data, titel, auteur , bezoek, formaat, GPS coördinaten, beschrijving, labels en albums';
+$lang['Items'] = 'Items';
+$lang['Name, URL name, last modification date, number of photos and URL of each tag'] = 'Naam, URL naam, datum van laatste wijziging, aantal foto\'s en URL van ieder label';
+$lang['Name, parent album, full path and URL of each album'] = 'Naam. huidig album. volledig pad en URL van elk album';
+$lang['Photo, date, author, email, website, validation status and content'] = 'Foto, datum, auteur, email, website, validatiestatus en inhoud';
+$lang['Username, email, status, language, registration date, privacy level, groups and last visit'] = 'Gebruikersnaam, email, status, taal, registratie datum, privacyniveau, groepen en laatste bezoek';
